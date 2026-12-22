@@ -1,0 +1,25 @@
+{
+  "name": "pdf-comments-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit PDF review comments, sticky notes, highlights, redlines, reviewer /T author names, and /IRT reply threads locally before sharing documents.",
+  "type": "module",
+  "bin": {
+    "pdf-comments-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "remove-comments-from-pdf",
+    "pdf-annotations",
+    "pdf-review-comments",
+    "pdf-audit",
+    "pdf-privacy",
+    "iso-32000",
+    "cli"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/remove-comments-from-pdf"
+}
